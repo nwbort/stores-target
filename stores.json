@@ -12,18 +12,6 @@
     "longitude": 144.362286,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 8:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -34,9 +22,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 8:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -51,7 +51,7 @@
     "longitude": 153.131824,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -63,7 +63,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -75,7 +75,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -90,18 +90,6 @@
     "longitude": 149.177303,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -112,9 +100,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -129,18 +129,6 @@
     "longitude": 143.854963,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 8:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -151,9 +139,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 8:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -168,7 +168,7 @@
     "longitude": 146.915805,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -180,7 +180,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -192,7 +192,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -207,18 +207,6 @@
     "longitude": 146.882832,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 7:00 PM",
-          "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -229,9 +217,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 7:00 PM",
+          "Friday": "8:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -246,18 +246,6 @@
     "longitude": 145.401756,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -268,9 +256,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -285,18 +285,6 @@
     "longitude": 144.279917,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -307,9 +295,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -324,18 +324,6 @@
     "longitude": 138.605741,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 7:00 PM",
-          "Tuesday": "8:00 AM – 7:00 PM",
-          "Wednesday": "8:00 AM – 7:00 PM",
-          "Thursday": "8:00 AM – 7:00 PM",
-          "Friday": "8:00 AM – 9:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
@@ -346,9 +334,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 7:00 PM",
+          "Tuesday": "8:00 AM – 7:00 PM",
+          "Wednesday": "8:00 AM – 7:00 PM",
+          "Thursday": "8:00 AM – 7:00 PM",
+          "Friday": "8:00 AM – 9:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -363,7 +363,7 @@
     "longitude": 151.354284,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -375,7 +375,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -387,7 +387,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -402,7 +402,7 @@
     "longitude": 151.643814,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -414,7 +414,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -426,7 +426,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -441,18 +441,6 @@
     "longitude": 138.692024,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -463,9 +451,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -480,18 +480,6 @@
     "longitude": 142.482639,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 6:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -502,9 +490,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -519,18 +519,6 @@
     "longitude": 138.675103,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -541,9 +529,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -558,18 +558,6 @@
     "longitude": 138.572319,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -580,9 +568,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -597,18 +597,6 @@
     "longitude": 153.399649,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:30 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -619,9 +607,21 @@
           "Saturday": "8:00 AM – 5:30 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:30 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "TAS",
@@ -636,7 +636,7 @@
     "longitude": 147.136845,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -648,7 +648,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -660,7 +660,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -675,18 +675,6 @@
     "longitude": 115.748091,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 6:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -697,9 +685,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 6:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -714,18 +714,6 @@
     "longitude": 153.089275,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -736,9 +724,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -753,18 +753,6 @@
     "longitude": 153.544821,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:30 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -775,9 +763,21 @@
           "Saturday": "8:00 AM – 5:30 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:30 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -792,18 +792,6 @@
     "longitude": 115.900313,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -814,9 +802,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -831,18 +831,6 @@
     "longitude": 115.938282,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -853,9 +841,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -870,18 +870,6 @@
     "longitude": 138.603175,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -892,9 +880,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -909,18 +909,6 @@
     "longitude": 152.352555,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 4:30 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -931,9 +919,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:30 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -948,18 +948,6 @@
     "longitude": 150.510192,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 4:30 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -970,9 +958,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:30 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -987,7 +987,7 @@
     "longitude": 151.148312,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -999,7 +999,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -1011,7 +1011,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1026,18 +1026,6 @@
     "longitude": 145.240129,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "10:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1048,9 +1036,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "10:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "10:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -1065,7 +1065,7 @@
     "longitude": 153.037013,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -1073,11 +1073,11 @@
           "Thursday": "8:00 AM – 9:00 PM",
           "Friday": "8:00 AM – 7:00 PM",
           "Saturday": "8:00 AM – 5:30 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
+          "Sunday": "9:00 AM – 6:00 PM"
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -1089,7 +1089,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -1104,18 +1104,6 @@
     "longitude": 115.800566,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1126,9 +1114,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -1143,18 +1143,6 @@
     "longitude": 116.009518,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1165,9 +1153,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1182,18 +1182,6 @@
     "longitude": 147.0631,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1204,9 +1192,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -1221,18 +1221,6 @@
     "longitude": 115.856377,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1243,9 +1231,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -1260,18 +1260,6 @@
     "longitude": 138.66995,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -1282,9 +1270,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -1299,7 +1299,7 @@
     "longitude": 153.127261,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -1311,7 +1311,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -1323,7 +1323,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1338,18 +1338,6 @@
     "longitude": 145.053726,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1360,9 +1348,21 @@
           "Saturday": "8:00 AM – 8:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -1377,18 +1377,6 @@
     "longitude": 151.184244,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 8:00 PM",
-          "Tuesday": "9:00 AM – 8:00 PM",
-          "Wednesday": "9:00 AM – 8:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 8:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 7:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
@@ -1399,9 +1387,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 8:00 PM",
+          "Tuesday": "9:00 AM – 8:00 PM",
+          "Wednesday": "9:00 AM – 8:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 8:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -1416,7 +1416,7 @@
     "longitude": 151.224702,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 8:00 PM",
           "Tuesday": "8:00 AM – 8:00 PM",
@@ -1428,7 +1428,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 8:00 PM",
           "Tuesday": "8:00 AM – 8:00 PM",
@@ -1440,7 +1440,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1455,18 +1455,6 @@
     "longitude": 145.304423,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1477,9 +1465,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1494,18 +1494,6 @@
     "longitude": 145.123698,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1516,9 +1504,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1533,18 +1533,6 @@
     "longitude": 145.164641,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "10:00 AM – 7:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1555,9 +1543,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "10:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "10:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1572,18 +1572,6 @@
     "longitude": 144.319404,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 7:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -1594,9 +1582,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 9:00 PM",
+          "Tuesday": "9:00 AM – 9:00 PM",
+          "Wednesday": "9:00 AM – 9:00 PM",
+          "Thursday": "9:00 AM – 10:00 PM",
+          "Friday": "9:00 AM – 10:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -1611,18 +1611,6 @@
     "longitude": 145.030861,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 8:00 PM",
-          "Tuesday": "9:00 AM – 8:00 PM",
-          "Wednesday": "9:00 AM – 8:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
@@ -1633,9 +1621,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 9:00 PM",
+          "Tuesday": "9:00 AM – 9:00 PM",
+          "Wednesday": "9:00 AM – 9:00 PM",
+          "Thursday": "9:00 AM – 10:00 PM",
+          "Friday": "9:00 AM – 10:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -1650,7 +1650,7 @@
     "longitude": 149.722263,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -1662,7 +1662,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -1674,7 +1674,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "ACT",
@@ -1689,7 +1689,7 @@
     "longitude": 149.063815,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:30 AM – 7:00 PM",
           "Tuesday": "8:30 AM – 7:00 PM",
@@ -1701,7 +1701,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:30 AM – 7:00 PM",
           "Tuesday": "8:30 AM – 7:00 PM",
@@ -1713,7 +1713,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -1728,7 +1728,7 @@
     "longitude": 150.818787,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -1740,7 +1740,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -1752,7 +1752,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -1767,18 +1767,6 @@
     "longitude": 153.383857,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 7:00 PM",
-          "Tuesday": "8:00 AM – 7:00 PM",
-          "Wednesday": "8:00 AM – 7:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
@@ -1789,9 +1777,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 7:00 PM",
+          "Tuesday": "8:00 AM – 7:00 PM",
+          "Wednesday": "8:00 AM – 7:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 7:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -1806,18 +1806,6 @@
     "longitude": 138.544878,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -1828,9 +1816,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -1845,18 +1845,6 @@
     "longitude": 115.748029,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -1867,9 +1855,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -1884,7 +1884,7 @@
     "longitude": 153.039614,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -1896,7 +1896,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -1908,7 +1908,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -1923,18 +1923,6 @@
     "longitude": 138.520028,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -1945,9 +1933,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -1962,18 +1962,6 @@
     "longitude": 153.191138,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -1984,9 +1972,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2000,7 +2000,7 @@
     "latitude": -32.963855,
     "longitude": 151.693086,
     "tradingHours": [],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2015,7 +2015,7 @@
     "longitude": 151.947953,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -2027,7 +2027,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -2039,7 +2039,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -2054,18 +2054,6 @@
     "longitude": 138.624131,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -2076,9 +2064,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2093,7 +2093,7 @@
     "longitude": 151.000157,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
           "Tuesday": "9:00 AM – 8:00 PM",
@@ -2105,7 +2105,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
           "Tuesday": "9:00 AM – 8:00 PM",
@@ -2117,7 +2117,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2132,7 +2132,7 @@
     "longitude": 152.90837,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2144,7 +2144,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2156,7 +2156,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NT",
@@ -2171,7 +2171,7 @@
     "longitude": 130.986315,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -2183,7 +2183,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -2195,7 +2195,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2210,7 +2210,7 @@
     "longitude": 146.050429,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -2222,7 +2222,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -2234,7 +2234,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2249,7 +2249,7 @@
     "longitude": 150.839882,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:30 AM – 6:00 PM",
           "Tuesday": "8:30 AM – 6:00 PM",
@@ -2261,7 +2261,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:30 AM – 6:00 PM",
           "Tuesday": "8:30 AM – 6:00 PM",
@@ -2273,7 +2273,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2288,18 +2288,6 @@
     "longitude": 152.949928,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -2310,9 +2298,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -2327,18 +2327,6 @@
     "longitude": 145.313072,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -2349,9 +2337,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -2366,18 +2366,6 @@
     "longitude": 144.774111,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -2388,9 +2376,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "TAS",
@@ -2405,7 +2405,7 @@
     "longitude": 147.327535,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2417,7 +2417,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2429,7 +2429,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "ACT",
@@ -2444,7 +2444,7 @@
     "longitude": 149.06535,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2456,7 +2456,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2468,7 +2468,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2483,18 +2483,6 @@
     "longitude": 151.410099,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -2505,9 +2493,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2522,18 +2522,6 @@
     "longitude": 153.031867,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 7:00 PM",
-          "Tuesday": "8:00 AM – 7:00 PM",
-          "Wednesday": "8:00 AM – 7:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "8:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
@@ -2544,9 +2532,21 @@
           "Saturday": "8:00 AM – 9:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 9:00 PM",
+          "Tuesday": "8:00 AM – 9:00 PM",
+          "Wednesday": "8:00 AM – 9:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 9:00 PM",
+          "Saturday": "8:00 AM – 9:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2561,18 +2561,6 @@
     "longitude": 153.017108,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -2583,9 +2571,21 @@
           "Saturday": "8:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 7:00 PM",
+          "Tuesday": "8:00 AM – 7:00 PM",
+          "Wednesday": "8:00 AM – 7:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 7:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -2600,18 +2600,6 @@
     "longitude": 144.88295,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -2622,9 +2610,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2639,18 +2639,6 @@
     "longitude": 151.100951,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -2661,9 +2649,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2678,18 +2678,6 @@
     "longitude": 151.106931,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 8:00 PM",
-          "Tuesday": "9:00 AM – 8:00 PM",
-          "Wednesday": "9:00 AM – 8:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 8:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
@@ -2700,9 +2688,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 8:00 PM",
+          "Tuesday": "9:00 AM – 8:00 PM",
+          "Wednesday": "9:00 AM – 8:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 8:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2717,18 +2717,6 @@
     "longitude": 152.991891,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -2739,9 +2727,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -2756,18 +2756,6 @@
     "longitude": 115.640573,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 6:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "10:00 AM – 4:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -2778,9 +2766,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "10:00 AM – 4:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 6:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 4:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2795,7 +2795,7 @@
     "longitude": 150.929686,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2807,7 +2807,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -2819,7 +2819,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2834,18 +2834,6 @@
     "longitude": 151.006209,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -2856,9 +2844,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -2873,7 +2873,7 @@
     "longitude": 150.907428,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -2885,7 +2885,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -2897,7 +2897,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -2912,18 +2912,6 @@
     "longitude": 145.102515,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -2934,9 +2922,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -2951,18 +2951,6 @@
     "longitude": 115.765581,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -2973,9 +2961,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -2990,7 +2990,7 @@
     "longitude": 153.024533,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3002,7 +3002,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3014,7 +3014,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3028,7 +3028,7 @@
     "latitude": -34.207915,
     "longitude": 142.1405,
     "tradingHours": [],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3043,18 +3043,6 @@
     "longitude": 153.158174,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 7:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 4:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -3065,9 +3053,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 7:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:30 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -3082,18 +3082,6 @@
     "longitude": 138.606946,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 8:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "10:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3104,9 +3092,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 8:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3121,7 +3121,7 @@
     "longitude": 153.336487,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3129,11 +3129,11 @@
           "Thursday": "8:00 AM – 9:00 PM",
           "Friday": "8:00 AM – 7:00 PM",
           "Saturday": "8:00 AM – 5:30 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
+          "Sunday": "9:00 AM – 6:00 PM"
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3145,7 +3145,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NT",
@@ -3159,7 +3159,7 @@
     "latitude": -23.69745,
     "longitude": 133.882472,
     "tradingHours": [],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3174,7 +3174,7 @@
     "longitude": 150.987401,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -3186,7 +3186,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
           "Tuesday": "9:00 AM – 7:00 PM",
@@ -3198,7 +3198,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3213,18 +3213,6 @@
     "longitude": 145.169681,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 8:00 PM",
-          "Friday": "9:00 AM – 8:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3235,9 +3223,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 8:00 PM",
+          "Friday": "9:00 AM – 8:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3252,18 +3252,6 @@
     "longitude": 144.726398,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -3274,9 +3262,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -3291,18 +3291,6 @@
     "longitude": 138.750527,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 8:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "10:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3313,9 +3301,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 8:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3330,7 +3330,7 @@
     "longitude": 152.460824,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3342,7 +3342,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3354,7 +3354,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3369,18 +3369,6 @@
     "longitude": 153.102966,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -3391,9 +3379,21 @@
           "Saturday": "8:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3408,18 +3408,6 @@
     "longitude": 144.735325,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 8:00 PM",
-          "Tuesday": "9:00 AM – 8:00 PM",
-          "Wednesday": "9:00 AM – 8:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 7:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
@@ -3430,9 +3418,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 7:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 8:00 PM",
+          "Tuesday": "9:00 AM – 8:00 PM",
+          "Wednesday": "9:00 AM – 8:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3447,7 +3447,7 @@
     "longitude": 152.936085,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -3459,7 +3459,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 5:30 PM",
           "Tuesday": "9:00 AM – 5:30 PM",
@@ -3471,7 +3471,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "TAS",
@@ -3486,7 +3486,7 @@
     "longitude": 145.904364,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3498,7 +3498,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3510,7 +3510,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3525,7 +3525,7 @@
     "longitude": 152.757206,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3533,11 +3533,11 @@
           "Thursday": "8:00 AM – 9:00 PM",
           "Friday": "8:00 AM – 7:00 PM",
           "Saturday": "8:00 AM – 5:30 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
+          "Sunday": "9:00 AM – 6:00 PM"
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3549,7 +3549,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3564,7 +3564,7 @@
     "longitude": 150.153005,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3576,7 +3576,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3588,7 +3588,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3603,18 +3603,6 @@
     "longitude": 145.165417,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 8:00 PM",
-          "Friday": "9:00 AM – 8:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "10:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3625,9 +3613,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "10:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 8:00 PM",
+          "Friday": "9:00 AM – 8:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "10:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3642,7 +3642,7 @@
     "longitude": 151.1934,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
           "Tuesday": "9:00 AM – 8:00 PM",
@@ -3654,7 +3654,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
           "Tuesday": "9:00 AM – 8:00 PM",
@@ -3666,7 +3666,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -3681,18 +3681,6 @@
     "longitude": 116.016082,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3703,9 +3691,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3720,7 +3720,7 @@
     "longitude": 151.70984,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3732,7 +3732,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -3744,7 +3744,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3759,18 +3759,6 @@
     "longitude": 145.072921,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "10:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -3781,9 +3769,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3798,7 +3798,7 @@
     "longitude": 151.052403,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "CLOSED",
           "Tuesday": "CLOSED",
@@ -3810,7 +3810,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "CLOSED",
           "Tuesday": "CLOSED",
@@ -3822,7 +3822,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -3837,18 +3837,6 @@
     "longitude": 142.194648,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 6:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "10:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -3859,9 +3847,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 6:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3876,7 +3876,7 @@
     "longitude": 152.939697,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -3884,11 +3884,11 @@
           "Thursday": "8:00 AM – 9:00 PM",
           "Friday": "8:00 AM – 6:00 PM",
           "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
+          "Sunday": "9:00 AM – 6:00 PM"
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -3900,7 +3900,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -3915,7 +3915,7 @@
     "longitude": 150.798583,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -3927,7 +3927,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -3939,7 +3939,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -3954,7 +3954,7 @@
     "longitude": 152.972436,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3966,7 +3966,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -3978,7 +3978,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "TAS",
@@ -3993,7 +3993,7 @@
     "longitude": 147.135618,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4005,7 +4005,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4017,7 +4017,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "SA",
@@ -4032,18 +4032,6 @@
     "longitude": 138.493479,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 7:00 PM",
-          "Saturday": "9:00 AM – 5:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -4054,9 +4042,21 @@
           "Saturday": "9:00 AM – 5:00 PM",
           "Sunday": "9:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 7:00 PM",
+          "Tuesday": "9:00 AM – 7:00 PM",
+          "Wednesday": "9:00 AM – 7:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 7:00 PM",
+          "Saturday": "9:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -4071,7 +4071,7 @@
     "longitude": 150.89175,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4083,7 +4083,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4095,7 +4095,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -4110,7 +4110,7 @@
     "longitude": 150.89263,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4122,7 +4122,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
           "Tuesday": "9:00 AM – 6:00 PM",
@@ -4134,7 +4134,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -4149,7 +4149,7 @@
     "longitude": 146.323031,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 5:00 PM",
           "Tuesday": "9:00 AM – 5:00 PM",
@@ -4161,7 +4161,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "9:00 AM – 5:00 PM",
           "Tuesday": "9:00 AM – 5:00 PM",
@@ -4173,7 +4173,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4188,18 +4188,6 @@
     "longitude": 153.085551,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 7:00 PM",
-          "Tuesday": "8:00 AM – 7:00 PM",
-          "Wednesday": "8:00 AM – 7:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
@@ -4210,9 +4198,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 7:00 PM",
+          "Tuesday": "8:00 AM – 7:00 PM",
+          "Wednesday": "8:00 AM – 7:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 7:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4227,18 +4227,6 @@
     "longitude": 153.4292,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 7:00 PM",
-          "Tuesday": "8:00 AM – 7:00 PM",
-          "Wednesday": "8:00 AM – 7:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
@@ -4249,9 +4237,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 7:00 PM",
+          "Tuesday": "8:00 AM – 7:00 PM",
+          "Wednesday": "8:00 AM – 7:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 7:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -4266,18 +4266,6 @@
     "longitude": 145.282234,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -4288,9 +4276,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -4305,18 +4305,6 @@
     "longitude": 145.084075,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 8:00 PM",
-          "Tuesday": "9:00 AM – 8:00 PM",
-          "Wednesday": "9:00 AM – 8:00 PM",
-          "Thursday": "9:00 AM – 10:00 PM",
-          "Friday": "9:00 AM – 10:00 PM",
-          "Saturday": "9:00 AM – 9:00 PM",
-          "Sunday": "9:00 AM – 7:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 8:00 PM",
@@ -4327,9 +4315,21 @@
           "Saturday": "8:00 AM – Midday",
           "Sunday": "9:00 AM – 9:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 8:00 PM",
+          "Tuesday": "9:00 AM – 8:00 PM",
+          "Wednesday": "9:00 AM – 8:00 PM",
+          "Thursday": "9:00 AM – 10:00 PM",
+          "Friday": "9:00 AM – 10:00 PM",
+          "Saturday": "9:00 AM – 9:00 PM",
+          "Sunday": "9:00 AM – 7:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -4344,18 +4344,6 @@
     "longitude": 145.229982,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 6:00 PM",
-          "Sunday": "10:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -4366,9 +4354,21 @@
           "Saturday": "9:00 AM – 6:00 PM",
           "Sunday": "10:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 9:00 PM",
+          "Friday": "9:00 AM – 9:00 PM",
+          "Saturday": "9:00 AM – 6:00 PM",
+          "Sunday": "10:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "VIC",
@@ -4383,18 +4383,6 @@
     "longitude": 144.678964,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 7:00 PM",
-          "Tuesday": "9:00 AM – 7:00 PM",
-          "Wednesday": "9:00 AM – 7:00 PM",
-          "Thursday": "9:00 AM – 9:00 PM",
-          "Friday": "9:00 AM – 9:00 PM",
-          "Saturday": "9:00 AM – 7:00 PM",
-          "Sunday": "9:00 AM – 6:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 7:00 PM",
@@ -4405,9 +4393,21 @@
           "Saturday": "9:00 AM – 7:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 9:00 PM",
+          "Tuesday": "9:00 AM – 9:00 PM",
+          "Wednesday": "9:00 AM – 9:00 PM",
+          "Thursday": "9:00 AM – 10:00 PM",
+          "Friday": "9:00 AM – 10:00 PM",
+          "Saturday": "9:00 AM – 7:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "NSW",
@@ -4422,7 +4422,7 @@
     "longitude": 150.736034,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -4434,7 +4434,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
           "Tuesday": "8:00 AM – 6:00 PM",
@@ -4446,7 +4446,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4461,7 +4461,7 @@
     "longitude": 152.90108,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -4473,7 +4473,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -4485,7 +4485,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -4500,18 +4500,6 @@
     "longitude": 115.823226,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "11:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -4522,9 +4510,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "11:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "WA",
@@ -4539,18 +4539,6 @@
     "longitude": 115.744075,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "9:00 AM – 6:00 PM",
-          "Tuesday": "9:00 AM – 6:00 PM",
-          "Wednesday": "9:00 AM – 6:00 PM",
-          "Thursday": "9:00 AM – 7:00 PM",
-          "Friday": "9:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 5:00 PM",
-          "Sunday": "10:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "9:00 AM – 6:00 PM",
@@ -4561,9 +4549,21 @@
           "Saturday": "8:00 AM – 5:00 PM",
           "Sunday": "10:00 AM – 5:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "9:00 AM – 6:00 PM",
+          "Tuesday": "9:00 AM – 6:00 PM",
+          "Wednesday": "9:00 AM – 6:00 PM",
+          "Thursday": "9:00 AM – 7:00 PM",
+          "Friday": "9:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 5:00 PM",
+          "Sunday": "9:00 AM – 5:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4578,7 +4578,7 @@
     "longitude": 152.86943,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "CLOSED",
           "Tuesday": "CLOSED",
@@ -4590,7 +4590,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "CLOSED",
           "Tuesday": "CLOSED",
@@ -4602,7 +4602,7 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4617,18 +4617,6 @@
     "longitude": 152.97911,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
-        "hours": {
-          "Monday": "8:00 AM – 6:00 PM",
-          "Tuesday": "8:00 AM – 6:00 PM",
-          "Wednesday": "8:00 AM – 6:00 PM",
-          "Thursday": "8:00 AM – 9:00 PM",
-          "Friday": "8:00 AM – 6:00 PM",
-          "Saturday": "8:00 AM – 6:00 PM",
-          "Sunday": "9:00 AM – 5:00 PM"
-        }
-      },
-      {
         "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 6:00 PM",
@@ -4639,9 +4627,21 @@
           "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
+      },
+      {
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
+        "hours": {
+          "Monday": "8:00 AM – 6:00 PM",
+          "Tuesday": "8:00 AM – 6:00 PM",
+          "Wednesday": "8:00 AM – 6:00 PM",
+          "Thursday": "8:00 AM – 9:00 PM",
+          "Friday": "8:00 AM – 6:00 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
+          "Sunday": "9:00 AM – 6:00 PM"
+        }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4656,7 +4656,7 @@
     "longitude": 153.316017,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -4668,19 +4668,19 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
           "Wednesday": "8:00 AM – 7:00 PM",
           "Thursday": "8:00 AM – 9:00 PM",
           "Friday": "8:00 AM – 7:00 PM",
-          "Saturday": "8:00 AM – 5:30 PM",
+          "Saturday": "8:00 AM – 6:00 PM",
           "Sunday": "9:00 AM – 6:00 PM"
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   },
   {
     "state": "QLD",
@@ -4695,7 +4695,7 @@
     "longitude": 145.7694851,
     "tradingHours": [
       {
-        "week": "Mon, 16 Nov – Sun, 22 Nov",
+        "week": "Mon, 23 Nov – Sun, 29 Nov",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -4707,7 +4707,7 @@
         }
       },
       {
-        "week": "Mon, 23 Nov – Sun, 29 Nov",
+        "week": "Mon, 30 Nov – Sun, 6 Dec",
         "hours": {
           "Monday": "8:00 AM – 7:00 PM",
           "Tuesday": "8:00 AM – 7:00 PM",
@@ -4719,6 +4719,6 @@
         }
       }
     ],
-    "detailsFetched": "2026-11-17"
+    "detailsFetched": "2026-11-24"
   }
 ]
